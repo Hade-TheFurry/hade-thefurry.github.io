@@ -24,7 +24,7 @@ jobs:
         with:
           personal_token: ${{ secrets.DEPLOY_TOKEN }}
           external_repository: hade-thefurry/hade-thefurry.github.io
-          publish_branch: main
+          publish_branch: origin
           publish_dir: ./dist
           destination_dir: qr
           keep_files: true
