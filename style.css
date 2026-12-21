@@ -77,6 +77,7 @@ a:hover {
 
 div.information {
     background-color: #9274c4; color: #1e1e2e; padding: 10px; border-radius: 1rem; width: fit-content; border: 2px solid #cba6f7;
+    padding-left: 32px; padding-right: 32px;
 }
 
 .information2 {
@@ -91,4 +92,11 @@ div.information2 {
     color: #cba6f7; padding: 10px;
     border-radius: 1rem; width: fit-content;
     border: 2px solid #cba6f7;
+}
+
+h2.sectionheader {
+    border-bottom: 2px solid #2e2e3e;
+    width: 100vw;
+    padding-bottom: 10px;
+    font-size: 33px;
 }
