@@ -1,6 +1,27 @@
 <head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="script.js"></script>
     <title>QR Code Generator</title>
 </head>
 <body>
-    
+    <div>
+        <h1 class="title">QR Code Generator</h1>
+    </div>
+    <form class="input">
+        <p class="sizeup">Target URL:</p>
+        <input class="mono" type="url" name="target" id="target" required placeholder="https://example.com/">
+        <p>Error Correction:</p>
+        <select class="mono" name="errorcorrection" id="errorc" required>
+            <option value="L">Low (7%)</option>
+            <option value="M">Medium (15%)</option>
+            <option value="Q">Quartile (25%)</option>
+            <option value="H">High (30%)</option>
+        </select>
+    </form>
 </body>

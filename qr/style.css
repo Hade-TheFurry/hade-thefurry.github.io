@@ -1,0 +1,29 @@
+.title {
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+.input {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+input {
+    zoom: 1.1;
+}
+
+code, .mono {
+    font-family: "JetBrains Mono", monospace;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.sizeup {
+    zoom: 1.2;
+}
