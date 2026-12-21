@@ -1,3 +1,4 @@
+
 name: Deploy QR
 
 on:
@@ -15,15 +16,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
+      - name: Build website
+        run: npm run build
 
-      - run: npm ci
-      - run: npm run build
-
-      - name: Deploy to website
+      - name: Deploy QR
         uses: peaceiris/actions-gh-pages@v4
         with:
           personal_token: ${{ secrets.DEPLOY_TOKEN }}
@@ -31,3 +27,4 @@ jobs:
           publish_branch: main
           publish_dir: ./dist
           destination_dir: qr
+          keep_files: true
