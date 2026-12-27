@@ -29,13 +29,6 @@ html {
     font-size: 65px;
 }
 
-.information {
-    justify-self: left;
-    margin-left: 32px;
-    font-size: 1.1em;
-    margin-right: 32px;
-}
-
 .gray-aroacegradient {
     font-weight: bold;
     color: transparent;
@@ -75,19 +68,14 @@ a:hover {
     text-decoration: underline;
 }
 
-div.information {
-    background-color: #9274c4; color: #1e1e2e; padding: 10px; border-radius: 1rem; width: fit-content; border: 2px solid #cba6f7;
-    padding-left: 32px; padding-right: 32px;
-}
-
-.information2 {
+.information {
     justify-self: left;
     margin-left: 32px;
     font-size: 1.1em;
     margin-right: 32px;
 }
 
-div.information2 {
+div.information {
     background-color: #313244;
     color: #cba6f7; padding: 10px;
     border-radius: 1rem; width: fit-content;
@@ -108,6 +96,7 @@ h2.sectionheader {
 }
 
 .subheader {
-    color: #353535;
+    color: white;
+    mix-blend-mode: difference;
     font-size: 0.75em;
 }
